@@ -8,7 +8,7 @@
 
 ## How to run it
 - Verified contract: https://sepolia.etherscan.io/address/0x97473f5eb75FaC8f7c73065d829dEaE76019DA5b#code
-- Compiler: 0.8.24, optimizer: disabled, EVM version: Remix default, constructor argument: 10 (minutes open)
+- Compiler: 0.8.34, optimizer: disabled, EVM version: Remix default, constructor argument: 10 (minutes open)
 - To play a fresh round:
   1. Deploy `Lottery` with the minutes open.
   2. On Etherscan: Write Contract, connect MetaMask, call `enter` with 0.001 ETH.
